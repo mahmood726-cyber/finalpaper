@@ -1,0 +1,6 @@
+"Dataset","RMSE","MAE","Coverage","Correlation","Conv_LOO","Conv_KFold"
+"BCG vaccine",0.594,0.435,100,0.469,100,NA
+"Teacher expectancy",0.327,0.224,89.5,0.409,100,NA
+"St. John's Wort",1.095,0.843,86.4,-0.191,100,100
+"Achievement (simple)",0.328,0.249,92.9,-0.011,100,100
+"Achievement (complex)",0.286,0.207,94.6,0.523,100,100
